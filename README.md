@@ -1,3 +1,5 @@
+## Ops Queue 
+
 # Ops Queue
 
 A small request triage and assignment app. I built it for the QuickOps Full Stack Engineer assessment.
@@ -170,8 +172,4 @@ R109 is the tie case: Dev and Mira would both have 0 points left, so Dev wins be
 
 ## 11. Time spent
 
-- About [FILL IN] hours in total.
-
-## 12. Screenshot
-
-![Ops Queue screenshot](docs/screenshot.png)
+- About 30 hours in total.
